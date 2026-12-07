@@ -53,8 +53,14 @@ Learned how to create databases and tables, establish relationships between tabl
 ## Execution Evidence
 01_database creation
 <img width="959" height="503" alt="01_database_creation" src="https://github.com/user-attachments/assets/3871d46d-a44b-41b5-9d7a-28ecdc12b055" />
-
-
+02_department_table.
+<img width="959" height="539" alt="02_department_table" src="https://github.com/user-attachments/assets/a9abf887-0a5e-49d5-b91d-032a898f09d5" />
+03_student_table.
+<img width="959" height="503" alt="03_student_table" src="https://github.com/user-attachments/assets/f6730b03-ef06-4483-be07-759a9f9e43f1" />
+04_course_table
+<img width="959" height="501" alt="04_course_table" src="https://github.com/user-attachments/assets/2715bee8-bdab-4a8d-8998-1b500eaecdc4" />
+05_constraint_testing
+<img width="959" height="504" alt="05_constraint_testing" src="https://github.com/user-attachments/assets/80bef8cb-b485-49fe-b482-ea5f8a1bed90" />
 The SQL statements were executed using MySQL Workbench connected to a local MySQL Server.
 
 
