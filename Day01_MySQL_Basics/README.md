@@ -51,6 +51,9 @@ To understand MySQL Workbench, database creation, table creation, data types and
 Learned how to create databases and tables, establish relationships between tables and use constraints to maintain data integrity.
 
 ## Execution Evidence
+01_database creation
+<img width="959" height="503" alt="01_database_creation" src="https://github.com/user-attachments/assets/3871d46d-a44b-41b5-9d7a-28ecdc12b055" />
+
 
 The SQL statements were executed using MySQL Workbench connected to a local MySQL Server.
 
