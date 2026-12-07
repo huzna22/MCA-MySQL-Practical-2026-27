@@ -1,3 +1,4 @@
+Constraint testing
 <img width="959" height="504" alt="05_constraint_testing" src="https://github.com/user-attachments/assets/2e0e5b6e-686e-4771-b188-d892addf756b" />
 <img width="959" height="501" alt="04_course_table" src="https://github.com/user-attachments/assets/66575322-ffbe-4ad3-81c8-06e845b039a5" />
 <img width="959" height="503" alt="03_student_table" src="https://github.com/user-attachments/assets/3f911355-8756-4e73-85f6-54fdf3ab2383" />
