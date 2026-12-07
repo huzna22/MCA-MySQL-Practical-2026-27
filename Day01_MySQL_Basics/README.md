@@ -61,7 +61,7 @@ Learned how to create databases and tables, establish relationships between tabl
 <img width="959" height="501" alt="04_course_table" src="https://github.com/user-attachments/assets/2715bee8-bdab-4a8d-8998-1b500eaecdc4" />
 05_constraint_testing
 <img width="959" height="504" alt="05_constraint_testing" src="https://github.com/user-attachments/assets/80bef8cb-b485-49fe-b482-ea5f8a1bed90" />
-The SQL statements were executed using MySQL Workbench connected to a local MySQL Server.
+ The SQL statements were executed using MySQL Workbench connected to a local MySQL Server.
 
 
 ## Session 1 - Follow-up Exercise
