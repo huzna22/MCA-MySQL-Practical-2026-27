@@ -118,7 +118,7 @@ from multiple tables using SQL queries.
 
 library_assignment
 ### Library Assignment
-](./06_library_assignment.png)
+
 ![07_book_table](https://github.com/user-attachments/assets/53d86cbd-f951-463a-9016-85bf0fd3c608)
 member table
 ![08_member_table](https://github.com/user-attachments/assets/e859b520-0453-4453-8e74-32a37b8bfe03)
