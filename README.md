@@ -16,10 +16,10 @@ This repository documents my daily learning and practical exercises in MySQL.
 | Session | Topic | Status |
 |---|---|---|
 | Day 01 | MySQL Basics and Constraints | Completed |
-| Day 02 | DML Commands | Pending |
-| Day 03 | SELECT Queries | Pending |
-| Day 04 | SQL Operators | Pending |
-| Day 05 | Aggregate Functions | Pending |
+| Day 02 | DML Commands | completed|
+| Day 03 | SELECT Queries | completed |
+| Day 04 | SQL Operators | completed|
+| Day 05 | Aggregate Functions | completed |
 
 ## Learning Evidence
 All practical exercises are maintained as SQL files with descriptions and comments.
