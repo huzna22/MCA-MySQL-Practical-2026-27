@@ -117,7 +117,9 @@ from multiple tables using SQL queries.
 ## Execution Evidence
 
 library_assignment
-![06_library_assignment png](https://github.com/user-attachments/assets/9ee0e0ac-05a4-410c-8f95-7c1e8b7d6ba1)
+### Library Assignment
+
+![06_library_assignment](https://github.com/user-attachments/assets/9ee0e0ac-05a4-410c-8f95-7c1e8b7d6ba1)
 
 
 
