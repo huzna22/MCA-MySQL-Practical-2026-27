@@ -115,13 +115,27 @@ modify table structures and retrieve information
 from multiple tables using SQL queries.
 
 ## Execution Evidence
-
-library_assignment
-### Library Assignment
-
-![06_library_assignment](https://github.com/user-attachments/assets/9ee0e0ac-05a4-410c-8f95-7c1e8b7d6ba1)
-
-
+<img width="588" height="150" alt="06_library_assignment" src="https://github.com/user-attachments/assets/c1a429a5-4f4a-416c-9236-a361764d4fd9" />
+<img width="939" height="209" alt="08_member_table" src="https://github.com/user-attachments/assets/7102f110-a345-423f-ba69-bd742c8a91f3" />
+<img width="947" height="203" alt="07_book_table" src="https://github.com/user-attachments/assets/a6b4d70e-2033-4992-8259-b2de44e51d4e" />
+<img width="939" height="209" alt="08_member_table" src="https://github.com/user-attachments/assets/7836aa6c-91f0-4aa1-83b9-afc416270107" />
+<img width="478" height="176" alt="A1_insert_departments" src="https://github.com/user-attachments/assets/1cb0907c-5384-4aa3-89aa-a2e0046d10ed" />
+<img width="850" height="223" alt="A2_insert_students" src="https://github.com/user-attachments/assets/827fe450-ff12-40e4-b689-910af263ac86" />
+<img width="746" height="199" alt="A3_insert_courses" src="https://github.com/user-attachments/assets/fd0607b6-439b-4b16-8307-6eeab91bcfbb" />
+<img width="823" height="107" alt="B1_update_student" src="https://github.com/user-attachments/assets/2f511ac3-
+4770-43ae-a5ee-1e256706e208" />
+<img width="829" height="207" alt="B3_delete_student" src="https://github.com/user-attachments/assets/55922eed-1733-4f9e-b47d-17988efe2b21" />
+<img width="717" height="190" alt="B2_update_fees" src="https://github.com/user-attachments/assets/783a0403-511b-45d7-9c25-a29b613b5338" />
+<img width="557" height="173" alt="B4_foreign_key" src="https://github.com/user-attachments/assets/89e45792-b72e-4161-b8f9-399bee44db83" />
+<img width="995" height="285" alt="C5_add_column" src="https://github.com/user-attachments/assets/f49a6595-c28b-403c-92a0-0b04791b9242" />
+<img width="946" height="259" alt="C6_modify_column" src="https://github.com/user-attachments/assets/2b82cd39-ff3a-4999-892a-2a36a52c8c3f" />
+<img width="969" height="158" alt="C7_drop_column" src="https://github.com/user-attachments/assets/364fca69-7a90-4354-bad8-7775dcca9ea4" />
+<img width="864" height="145" alt="D8_and" src="https://github.com/user-attachments/assets/3a1a19ae-108a-435f-9f65-10e86a4f2f8a" />
+<img width="876" height="231" alt="D9_like" src="https://github.com/user-attachments/assets/6da94875-e885-4614-afbd-609833830337" />
+<img width="254" height="102" alt="D11a_count" src="https://github.com/user-attachments/assets/56fb9af8-5f24-4c47-a30c-37dfa7fa630f" />
+<img width="841" height="201" alt="D10_order_by" src="https://github.com/user-attachments/assets/fe5ec0b0-b6d2-4359-a934-299f39dcd2c3" />
+<img width="303" height="105" alt="D11b_avg" src="https://github.com/user-attachments/assets/ac4ac415-30f5-43d3-8315-c9122ee8fae7" />
+<img width="302" height="132" alt="D12_group_by" src="https://github.com/user-attachments/assets/2a978acc-b6bd-48f2-b090-222140e7315f" />
 
 
 ### Submission Status
