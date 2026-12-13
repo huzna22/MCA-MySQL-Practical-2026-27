@@ -122,8 +122,8 @@ from multiple tables using SQL queries.
 <img width="478" height="176" alt="A1_insert_departments" src="https://github.com/user-attachments/assets/1cb0907c-5384-4aa3-89aa-a2e0046d10ed" />
 <img width="850" height="223" alt="A2_insert_students" src="https://github.com/user-attachments/assets/827fe450-ff12-40e4-b689-910af263ac86" />
 <img width="746" height="199" alt="A3_insert_courses" src="https://github.com/user-attachments/assets/fd0607b6-439b-4b16-8307-6eeab91bcfbb" />
-<img width="823" height="107" alt="B1_update_student" src="https://github.com/user-attachments/assets/2f511ac3-
-4770-43ae-a5ee-1e256706e208" />
+<img width="823" height="107" alt="B1_update_student" src="https://github.com/user-attachments/assets/996952f8-9d0e-47aa-8b14-169584bae60a" />
+
 <img width="829" height="207" alt="B3_delete_student" src="https://github.com/user-attachments/assets/55922eed-1733-4f9e-b47d-17988efe2b21" />
 <img width="717" height="190" alt="B2_update_fees" src="https://github.com/user-attachments/assets/783a0403-511b-45d7-9c25-a29b613b5338" />
 <img width="557" height="173" alt="B4_foreign_key" src="https://github.com/user-attachments/assets/89e45792-b72e-4161-b8f9-399bee44db83" />
