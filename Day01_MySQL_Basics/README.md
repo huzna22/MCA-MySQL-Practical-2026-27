@@ -13,22 +13,47 @@ To understand MySQL Workbench, database creation, table creation, data types and
 
 ## Practical Exercises
 
+# Day 01 – MySQL Basics and Constraints
+
+## Objective
+
+To understand MySQL Workbench, database creation, table creation, data types and SQL constraints.
+
+## Software Used
+
+- MySQL Community Server 8.4.13
+- MySQL Workbench
+- Git and GitHub Desktop
+- Windows 11
+
+## Practical Exercises
+
 | File | Purpose |
 |---|---|
-| 01_database_creation.sql | Create and select a database |
-| 02_department_table.sql | Create a department table |
-| 03_student_table.sql | Create a student table with a foreign key |
-| 04_course_table.sql | Create a course table with validation constraints |
-| 05_constraint_testing.sql | Test SQL constraints |
+| `01_database_creation.sql` | Create and select a database |
+| `02_department_table.sql` | Create a department table |
+| `03_student_table.sql` | Create a student table with a foreign key |
+| `04_course_table.sql` | Create a course table with validation constraints |
+| `05_constraint_testing.sql` | Test SQL constraints |
+| `07_truncate_table_11-12-2026.sql` | Perform TRUNCATE operations on a table |
+| `08_drop_table_11-12-2026.sql` | Perform DROP TABLE operations |
 
-## Concepts Learned
 
+## 4. Concepts Learned
+
+### Database Operations
 - CREATE DATABASE
 - USE
 - SHOW DATABASES
+
+### Table Operations
 - CREATE TABLE
 - SHOW TABLES
 - DESCRIBE
+- TRUNCATE TABLE
+- DROP TABLE
+
+### Constraints
 - PRIMARY KEY
 - FOREIGN KEY
 - NOT NULL
@@ -36,9 +61,12 @@ To understand MySQL Workbench, database creation, table creation, data types and
 - CHECK
 - DEFAULT
 - AUTO_INCREMENT
-- INSERT and SELECT
 
-## Errors Encountered and Corrected
+### Data Operations
+- INSERT
+- SELECT
+
+## 5. Errors Encountered and Corrected
 
 **Error:** MySQL Error 1824 – Failed to open the referenced table 'department'.
 
@@ -46,10 +74,13 @@ To understand MySQL Workbench, database creation, table creation, data types and
 
 **Solution:** Created the department table first and then executed the student table creation statement again.
 
-## Learning Outcome
+## 6. Learning Outcome
 
-Learned how to create databases and tables, establish relationships between tables and use constraints to maintain data integrity.
-
+- Learned to create databases and tables.
+- Understood primary key and foreign key relationships.
+- Learned to apply constraints for data integrity.
+- Practiced inserting and retrieving records.
+- Understood TRUNCATE and DROP TABLE operations.
 ## Execution Evidence
 01_database creation
 <img width="959" height="503" alt="01_database_creation" src="https://github.com/user-attachments/assets/3871d46d-a44b-41b5-9d7a-28ecdc12b055" />
@@ -61,7 +92,22 @@ Learned how to create databases and tables, establish relationships between tabl
 <img width="959" height="501" alt="04_course_table" src="https://github.com/user-attachments/assets/2715bee8-bdab-4a8d-8998-1b500eaecdc4" />
 05_constraint_testing
 <img width="959" height="504" alt="05_constraint_testing" src="https://github.com/user-attachments/assets/80bef8cb-b485-49fe-b482-ea5f8a1bed90" />
+ 07_truncate_table
+<img width="960" height="504" alt="Screenshot 2026-12-13 194729" src="https://github.com/user-attachments/assets/9991e465-1cfc-4c51-aa17-dce32dbdbec9" />
+<img width="960" height="504" alt="2" src="https://github.com/user-attachments/assets/cb085616-b1b6-4fc9-bed5-c508b48ed387" />
+<img width="960" height="504" alt="3" src="https://github.com/user-attachments/assets/c125853e-84db-42a9-b57f-e8a89da5c541" />
+<img width="960" height="504" alt="4" src="https://github.com/user-attachments/assets/c0b1ca84-4925-4b75-a66c-dbb212ccd71f" />
+08_drop_table
+<img width="960" height="504" alt="11" src="https://github.com/user-attachments/assets/588b7440-929b-49b7-9686-68c9df7eb5a3" />
+<img width="960" height="504" alt="12" src="https://github.com/user-attachments/assets/f3a6c611-7b5c-4708-a50c-7b7b3807e2bf" />
+<img width="960" height="504" alt="13" src="https://github.com/user-attachments/assets/7624f68e-f4cb-4945-a036-d1d59990a568" />
+<img width="960" height="504" alt="14" src="https://github.com/user-attachments/assets/423a152f-db54-4aec-a4b9-35f16f8610d1" />
+<img width="960" height="504" alt="15" src="https://github.com/user-attachments/assets/3c57c087-b633-4c41-b9c9-b25cd2ecf8a5" />
+<img width="960" height="504" alt="16" src="https://github.com/user-attachments/assets/4688e1f9-a896-4545-8abc-2b43ea19ee98" />
+ 
  The SQL statements were executed using MySQL Workbench connected to a local MySQL Server.
+
+ 
 
 
 ## Session 1 - Follow-up Exercise
