@@ -1,3 +1,21 @@
+/*
+--------------------------------------------------
+Course       : MySQL Practical
+Session      : Day 01 - MySQL Basics
+Topic        : DROP TABLE and IF EXISTS
+Purpose      : Demonstrates dropping temporary tables, using IF EXISTS and FOREIGN KEY constraints.
+Author       : Huzna Shajahan
+Date         : 13-12-2026
+--------------------------------------------------
+Commands used:
+1. CREATE TABLE
+2. INSERT INTO
+3. DROP TABLE
+4. SHOW TABLES
+5. DROP TABLE IF EXISTS
+6. FOREIGN KEY Constraint
+--------------------------------------------------
+*/
 USE college_db;
 
 -- Create temporary table
