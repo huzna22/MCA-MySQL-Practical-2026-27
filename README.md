@@ -16,7 +16,7 @@ This repository documents my daily learning and practical exercises in MySQL.
 | Session | Topic | Status |
 |---|---|---|
 | Day 01 | MySQL Basics and Constraints | Completed |
-| Day 02 | DML Commands | pending|
+| Day 02 | DML Commands | Completed|
 | Day 03 | SELECT Queries | pending|
 | Day 04 | SQL Operators | pending|
 | Day 05 | Aggregate Functions | pending |
